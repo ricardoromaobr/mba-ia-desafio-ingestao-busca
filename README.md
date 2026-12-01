@@ -1,6 +1,7 @@
 # Desafio MBA Engenharia de Software com IA - Full Cycle
 
 ### Para executar a aplicação siga os passos: 
+No diretório onde o projeto foi clonado siga as instruções
 1. Subir o banco de dados
 ```shell
 docker compose up -d 
