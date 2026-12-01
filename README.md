@@ -1,6 +1,6 @@
 # Desafio MBA Engenharia de Software com IA - Full Cycle
 
-Descreva abaixo como executar a sua solução.
+Abaixo os passos para executar a solução.
 
 Para executar a aplicação siga os passos: 
 1. Subir o banco de dados
