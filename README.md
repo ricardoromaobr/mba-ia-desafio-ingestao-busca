@@ -24,6 +24,14 @@ DATABASE_URL= <url de conexão do banco de dados>
 PG_VECTOR_COLLECTION_NAME=<collection name>
 PDF_PATH=<path para o pdf. ex: './document.pdf'>
 ```
+
+
+Exemplo de URL postgres rodando localhost, instalação na própria máquina
+
+```
+postgresql+psycopg://postgres:postgres@localhost:5432/rag
+```
+
 Esses variáveis são fundamental para que a palicação funcione.
 
 
