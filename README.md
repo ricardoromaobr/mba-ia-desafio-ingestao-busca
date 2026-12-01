@@ -1,8 +1,6 @@
 # Desafio MBA Engenharia de Software com IA - Full Cycle
 
-Abaixo os passos para executar a solução.
-
-Para executar a aplicação siga os passos: 
+### Para executar a aplicação siga os passos: 
 1. Subir o banco de dados
 ```shell
 docker compose up -d 
